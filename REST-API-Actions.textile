@@ -71,7 +71,9 @@ h2. <a name="error-codes" href="#error-codes">Error Codes</a>
 | "*20*":#error-id-20 | <a name="error-id-20" />You do not have permissions to view {ERROR}. |
 | "*21*":#error-id-21 | <a name="error-id-21" />The "{ERROR}" argument has to be a number. |
 | "*22*":#error-id-22 | <a name="error-id-22" />The argument for "order_by", "{ERROR}", was not found in the list available order by list: "({ERROR2})". |
-| "*22*":#error-id-23 | <a name="error-id-23" />The argument for "node_type", "{ERROR}", was not found in the list available node type list: "({ERROR2})". |
+| "*23*":#error-id-23 | <a name="error-id-23" />The argument for "node_type", "{ERROR}", was not found in the list available node type list: "({ERROR2})". |
+| "*24*":#error-id-24 | <a name="error-id-24" />The argument for "discussion_state", "{ERROR}", was not found in the list available discussion state list: "({ERROR2})". |
+| "*25*":#error-id-25 | <a name="error-id-25" />Arguments "{ERROR}" and "{ERROR2}" conflict. Only one allowed. |
 
 h2. <a name="user-error-codes" href="#user-error-codes">User Error Codes</a>
 
